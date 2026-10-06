@@ -1,10 +1,10 @@
 {
- "versionCode": 17,
- "versionName": "8.0.2-voice",
- "apkUrl": "app-17.apk",
- "apkSha256": "662d253a4cf6820e3651408606b752c77e652fba00ec1b9dbb1dd2fc27493cb4",
- "notes": "v17: speaker uses native lib, priv diag fix",
- "published": "2026-10-01T19:59:49Z",
+ "versionCode": 19,
+ "versionName": "9.0.1-diag",
+ "apkUrl": "app-19.apk",
+ "apkSha256": "ce9083b9249f537417e055b5563c34c15c04bf02ffda7349c48d071f6bc85d81",
+ "notes": "v19: system diagnostics in the log view",
+ "published": "2026-10-06T20:36:10Z",
  "voice": {
   "modelUrl": "https://github.com/chrispayneseo/spotify-lonovo/releases/download/model/vosk-model-small-en-us-0.15.zip",
   "modelSha256": "30f26242c4eb449f948e42cb302dd7a686cb29a3423a8367f99ff41780942498"
