@@ -1,10 +1,10 @@
 {
- "versionCode": 24,
- "versionName": "9.1.1-tidy",
- "apkUrl": "app-24.apk",
- "apkSha256": "06e6cc69845d251d0452dc7d90dfc76396271a78195f3920f53f79c2a9bb0fea",
- "notes": "tidy",
- "published": "2026-10-07T12:34:58Z",
+ "versionCode": 25,
+ "versionName": "9.1.2-tidy",
+ "apkUrl": "app-25.apk",
+ "apkSha256": "aeb0c0683abf6e9fb2b8e6da03047b577c9c7e3e3b94c658bd758fdf8c8dada9",
+ "notes": "tidy and weather",
+ "published": "2026-10-07T12:58:20Z",
  "voice": {
   "modelUrl": "https://github.com/chrispayneseo/spotify-lonovo/releases/download/model/vosk-model-small-en-us-0.15.zip",
   "modelSha256": "30f26242c4eb449f948e42cb302dd7a686cb29a3423a8367f99ff41780942498"
