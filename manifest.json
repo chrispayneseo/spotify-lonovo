@@ -1,10 +1,10 @@
 {
- "versionCode": 34,
- "versionName": "9.7.1-wake",
- "apkUrl": "app-34.apk",
- "apkSha256": "43f87fbdf068a6ec06eea7608820dbf8ed5645c393af297e581ee6a3e9e12b9c",
- "notes": "wake word: stronger music duck",
- "published": "2026-10-07T17:29:45Z",
+ "versionCode": 35,
+ "versionName": "9.8.0-podcasts",
+ "apkUrl": "app-35.apk",
+ "apkSha256": "6f735a9d29bde3211038cd8f52926d4dbe5d9c2d67719cc435998be8de4d79ed",
+ "notes": "podcasts page",
+ "published": "2026-10-07T18:24:18Z",
  "voice": {
   "modelUrl": "https://github.com/chrispayneseo/spotify-lonovo/releases/download/model/vosk-model-small-en-us-0.15.zip",
   "modelSha256": "30f26242c4eb449f948e42cb302dd7a686cb29a3423a8367f99ff41780942498"
