@@ -1,10 +1,10 @@
 {
- "versionCode": 32,
- "versionName": "9.6.1-voice",
- "apkUrl": "app-32.apk",
- "apkSha256": "65a55a0cf13cb6a41f881cd14c068887bf4e3600ad9bebe6516aafeaede5ab44",
- "notes": "voice: no send now button",
- "published": "2026-10-07T16:55:55Z",
+ "versionCode": 33,
+ "versionName": "9.7.0-wake",
+ "apkUrl": "app-33.apk",
+ "apkSha256": "f8be3fe0dc739c5a9545ae199a222cf7e971119d0a9a904d841e542bc1022380",
+ "notes": "wake word (off by default)",
+ "published": "2026-10-07T17:17:20Z",
  "voice": {
   "modelUrl": "https://github.com/chrispayneseo/spotify-lonovo/releases/download/model/vosk-model-small-en-us-0.15.zip",
   "modelSha256": "30f26242c4eb449f948e42cb302dd7a686cb29a3423a8367f99ff41780942498"
