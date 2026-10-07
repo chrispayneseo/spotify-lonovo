@@ -1,10 +1,10 @@
 {
- "versionCode": 29,
- "versionName": "9.4.1-sunset",
- "apkUrl": "app-29.apk",
- "apkSha256": "d721f7ca54fa083121612a610aea928af647e28ee6e95d6b04ba9a4ea9ea1ead",
- "notes": "night at sunset",
- "published": "2026-10-07T15:04:06Z",
+ "versionCode": 30,
+ "versionName": "9.5.0-focus",
+ "apkUrl": "app-30.apk",
+ "apkSha256": "a10ccd5b376c1cd90621016dca1434db6ba49ce9acc015b0c7d379226605a21a",
+ "notes": "focus timer",
+ "published": "2026-10-07T15:23:10Z",
  "voice": {
   "modelUrl": "https://github.com/chrispayneseo/spotify-lonovo/releases/download/model/vosk-model-small-en-us-0.15.zip",
   "modelSha256": "30f26242c4eb449f948e42cb302dd7a686cb29a3423a8367f99ff41780942498"
