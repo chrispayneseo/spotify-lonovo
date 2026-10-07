@@ -1,10 +1,10 @@
 {
- "versionCode": 21,
- "versionName": "9.0.3-adbrelay",
- "apkUrl": "app-21.apk",
- "apkSha256": "2cba82e5c7ed816e0b89e636e03c22d60ac1aea2fbf14cedd4d8c184f680350f",
- "notes": "v21: adb relay and microphone permission",
- "published": "2026-10-07T07:58:45Z",
+ "versionCode": 22,
+ "versionName": "9.0.4-diagserver",
+ "apkUrl": "app-22.apk",
+ "apkSha256": "680d0ab12fbe2ed9f2552348e905041675a4ed0da078ccceb4a9a8f6a79bc83d",
+ "notes": "v22: status page on port 5557",
+ "published": "2026-10-07T08:36:01Z",
  "voice": {
   "modelUrl": "https://github.com/chrispayneseo/spotify-lonovo/releases/download/model/vosk-model-small-en-us-0.15.zip",
   "modelSha256": "30f26242c4eb449f948e42cb302dd7a686cb29a3423a8367f99ff41780942498"
