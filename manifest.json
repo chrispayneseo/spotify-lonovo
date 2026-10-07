@@ -1,10 +1,10 @@
 {
- "versionCode": 19,
- "versionName": "9.0.1-diag",
- "apkUrl": "app-19.apk",
- "apkSha256": "ce9083b9249f537417e055b5563c34c15c04bf02ffda7349c48d071f6bc85d81",
- "notes": "v19: system diagnostics in the log view",
- "published": "2026-10-06T20:36:10Z",
+ "versionCode": 20,
+ "versionName": "9.0.2-msgfix",
+ "apkUrl": "app-20.apk",
+ "apkSha256": "e623c733784949ad4bec0a75898b60a7eba4feec2747293661f2d9e66830dd72",
+ "notes": "v20: fix updater messages",
+ "published": "2026-10-07T07:44:25Z",
  "voice": {
   "modelUrl": "https://github.com/chrispayneseo/spotify-lonovo/releases/download/model/vosk-model-small-en-us-0.15.zip",
   "modelSha256": "30f26242c4eb449f948e42cb302dd7a686cb29a3423a8367f99ff41780942498"
