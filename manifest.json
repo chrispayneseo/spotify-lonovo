@@ -1,10 +1,10 @@
 {
- "versionCode": 27,
- "versionName": "9.3.0-weather2",
- "apkUrl": "app-27.apk",
- "apkSha256": "9cb359cb2dfcd2b18c46674c8fe81e73c7a15386098f86eac6ef51f43731bca9",
- "notes": "weather page and rain alert",
- "published": "2026-10-07T14:42:31Z",
+ "versionCode": 28,
+ "versionName": "9.4.0-faces",
+ "apkUrl": "app-28.apk",
+ "apkSha256": "7f6ee842ca5e1dfe0b0654a2f76829f5ae6f9f7f977ebb174f86cf1c87081602",
+ "notes": "clock faces",
+ "published": "2026-10-07T15:02:11Z",
  "voice": {
   "modelUrl": "https://github.com/chrispayneseo/spotify-lonovo/releases/download/model/vosk-model-small-en-us-0.15.zip",
   "modelSha256": "30f26242c4eb449f948e42cb302dd7a686cb29a3423a8367f99ff41780942498"
