@@ -1,10 +1,10 @@
 {
- "versionCode": 40,
- "versionName": "10.0-deck",
- "apkUrl": "app-40.apk",
- "apkSha256": "5a7061393666d82e8b809efc81dbabe4ba645ec3017483d706987b6f35e5a087",
- "notes": "Stream Deck page",
- "published": "2026-10-08T12:26:33Z",
+ "versionCode": 41,
+ "versionName": "10.1-deck-ssh",
+ "apkUrl": "app-41.apk",
+ "apkSha256": "b6b50c3a46308f0445b204a4e54156b2bd1044f3a918d5570ee455348d511a17",
+ "notes": "Logos and SSH",
+ "published": "2026-10-08T12:49:39Z",
  "voice": {
   "modelUrl": "https://github.com/chrispayneseo/spotify-lonovo/releases/download/model/vosk-model-small-en-us-0.15.zip",
   "modelSha256": "30f26242c4eb449f948e42cb302dd7a686cb29a3423a8367f99ff41780942498"
