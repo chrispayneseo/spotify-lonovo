@@ -1,10 +1,10 @@
 {
- "versionCode": 39,
- "versionName": "9.11.1-podcast-display-fix",
- "apkUrl": "app-39.apk",
- "apkSha256": "91ac1679d81cd11b61ca18a6332a7d80214d5944616bef643c411fb8a005ecf0",
- "notes": "fix: show podcasts playing elsewhere",
- "published": "2026-10-07T23:20:39Z",
+ "versionCode": 40,
+ "versionName": "10.0-deck",
+ "apkUrl": "app-40.apk",
+ "apkSha256": "5a7061393666d82e8b809efc81dbabe4ba645ec3017483d706987b6f35e5a087",
+ "notes": "Stream Deck page",
+ "published": "2026-10-08T12:26:33Z",
  "voice": {
   "modelUrl": "https://github.com/chrispayneseo/spotify-lonovo/releases/download/model/vosk-model-small-en-us-0.15.zip",
   "modelSha256": "30f26242c4eb449f948e42cb302dd7a686cb29a3423a8367f99ff41780942498"
