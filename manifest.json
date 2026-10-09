@@ -1,10 +1,10 @@
 {
- "versionCode": 47,
- "versionName": "10.7-agenda",
- "apkUrl": "app-47.apk",
- "apkSha256": "98c7bacd42751f6023e5965b7547732d0af6a78f1efda9301baecc18ce247e18",
- "notes": "v47: agenda page",
- "published": "2026-10-09T12:54:47Z",
+ "versionCode": 49,
+ "versionName": "10.9-deck-ack-wait",
+ "apkUrl": "app-49.apk",
+ "apkSha256": "54b906c438f438106218d0c68fdb75b42940098c64a956a288bd3638d524472d",
+ "notes": "v49: deck waits longer, app button names",
+ "published": "2026-10-09T13:56:06Z",
  "voice": {
   "modelUrl": "https://github.com/chrispayneseo/spotify-lonovo/releases/download/model/vosk-model-small-en-us-0.15.zip",
   "modelSha256": "30f26242c4eb449f948e42cb302dd7a686cb29a3423a8367f99ff41780942498"
