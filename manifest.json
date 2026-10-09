@@ -1,10 +1,10 @@
 {
- "versionCode": 50,
- "versionName": "10.10-gemini-slack-logo",
- "apkUrl": "app-50.apk",
- "apkSha256": "7547bfe9cedcf344b72128bf66bd1431fe780e2003908e70075c8cfe7ae6c81e",
- "notes": "...",
- "published": "2026-10-09T19:59:09Z",
+ "versionCode": 51,
+ "versionName": "2.1",
+ "apkUrl": "app-51.apk",
+ "apkSha256": "954821e8fa79dccca5ac7c78aa35613b0cedc269fe4a1cd16d869c6b602e1e49",
+ "notes": "2.1: UX review fixes, shuffle and repeat, Air & UV, match-day mode",
+ "published": "2026-10-09T21:40:27Z",
  "voice": {
   "modelUrl": "https://github.com/chrispayneseo/spotify-lonovo/releases/download/model/vosk-model-small-en-us-0.15.zip",
   "modelSha256": "30f26242c4eb449f948e42cb302dd7a686cb29a3423a8367f99ff41780942498"
