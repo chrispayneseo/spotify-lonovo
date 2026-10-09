@@ -1,10 +1,10 @@
 {
- "versionCode": 45,
- "versionName": "10.5-selectable-glass-styles",
- "apkUrl": "app-45.apk",
- "apkSha256": "7894de147eb142b8ecf9da7a60d9939f053c103aa5df3c156cea0255eb225716",
- "notes": "v45: looks, audit fixes, burn-in guard, weather animation, football",
- "published": "2026-10-09T10:15:27Z",
+ "versionCode": 46,
+ "versionName": "10.6-team-badges",
+ "apkUrl": "app-46.apk",
+ "apkSha256": "827a29bab8d6eaf592a0d0c20a2f5dfbda86bf3c4e88a3c196b85942d7ec9e1f",
+ "notes": "v46: team badges",
+ "published": "2026-10-09T10:26:39Z",
  "voice": {
   "modelUrl": "https://github.com/chrispayneseo/spotify-lonovo/releases/download/model/vosk-model-small-en-us-0.15.zip",
   "modelSha256": "30f26242c4eb449f948e42cb302dd7a686cb29a3423a8367f99ff41780942498"
