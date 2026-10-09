@@ -1,10 +1,10 @@
 {
- "versionCode": 46,
- "versionName": "10.6-team-badges",
- "apkUrl": "app-46.apk",
- "apkSha256": "827a29bab8d6eaf592a0d0c20a2f5dfbda86bf3c4e88a3c196b85942d7ec9e1f",
- "notes": "v46: team badges",
- "published": "2026-10-09T10:26:39Z",
+ "versionCode": 47,
+ "versionName": "10.7-agenda",
+ "apkUrl": "app-47.apk",
+ "apkSha256": "98c7bacd42751f6023e5965b7547732d0af6a78f1efda9301baecc18ce247e18",
+ "notes": "v47: agenda page, team badges",
+ "published": "2026-10-09T12:36:56Z",
  "voice": {
   "modelUrl": "https://github.com/chrispayneseo/spotify-lonovo/releases/download/model/vosk-model-small-en-us-0.15.zip",
   "modelSha256": "30f26242c4eb449f948e42cb302dd7a686cb29a3423a8367f99ff41780942498"
