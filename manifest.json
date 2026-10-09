@@ -1,10 +1,10 @@
 {
- "versionCode": 43,
- "versionName": "10.3-deck-chrome-podcasts-panel",
- "apkUrl": "app-43.apk",
- "apkSha256": "f0022f039111fd4c15da5a453985d1ea3aacbe516d684298502053856ebb9271",
- "notes": "Deck: Chrome button, podcast list, jump to Now Playing, control panel",
- "published": "2026-10-08T14:23:19Z",
+ "versionCode": 45,
+ "versionName": "10.5-selectable-glass-styles",
+ "apkUrl": "app-45.apk",
+ "apkSha256": "7894de147eb142b8ecf9da7a60d9939f053c103aa5df3c156cea0255eb225716",
+ "notes": "v45: looks, audit fixes, burn-in guard, weather animation, football",
+ "published": "2026-10-09T10:15:27Z",
  "voice": {
   "modelUrl": "https://github.com/chrispayneseo/spotify-lonovo/releases/download/model/vosk-model-small-en-us-0.15.zip",
   "modelSha256": "30f26242c4eb449f948e42cb302dd7a686cb29a3423a8367f99ff41780942498"
