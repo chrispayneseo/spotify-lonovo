@@ -1,10 +1,10 @@
 {
- "versionCode": 49,
- "versionName": "10.9-deck-ack-wait",
- "apkUrl": "app-49.apk",
- "apkSha256": "8518d6b1339fb7cf90538888831850dd1fe28e965807b4b18fb96e95ef33ae8e",
- "notes": "v49: gemini button, slack logo, deck waits longer",
- "published": "2026-10-09T14:05:33Z",
+ "versionCode": 50,
+ "versionName": "10.10-gemini-slack-logo",
+ "apkUrl": "app-50.apk",
+ "apkSha256": "7547bfe9cedcf344b72128bf66bd1431fe780e2003908e70075c8cfe7ae6c81e",
+ "notes": "...",
+ "published": "2026-10-09T19:59:09Z",
  "voice": {
   "modelUrl": "https://github.com/chrispayneseo/spotify-lonovo/releases/download/model/vosk-model-small-en-us-0.15.zip",
   "modelSha256": "30f26242c4eb449f948e42cb302dd7a686cb29a3423a8367f99ff41780942498"
