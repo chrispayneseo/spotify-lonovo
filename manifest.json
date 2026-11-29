@@ -1,10 +1,10 @@
 {
- "versionCode": 53,
- "versionName": "2.2.0-play-podcasts",
- "apkUrl": "app-53.apk",
- "apkSha256": "236d49f56df6043196a77a8de142bf05166322be18dc40d05eeae5cdd0881d0a",
- "notes": "v53: Podcasts page, Spotify play page and voice search, design fixes",
- "published": "2026-11-29T19:44:23Z",
+ "versionCode": 54,
+ "versionName": "2.2.1-flip-leaf",
+ "apkUrl": "app-54.apk",
+ "apkSha256": "80242714e81099a1cbab8798c96451c975840a7210a9de29469bb085ecbb4bc5",
+ "notes": "v54: clock page lighter to draw (flip leaves only while flipping)",
+ "published": "2026-11-29T20:20:32Z",
  "voice": {
   "modelUrl": "https://github.com/chrispayneseo/spotify-lonovo/releases/download/model/vosk-model-small-en-us-0.15.zip",
   "modelSha256": "30f26242c4eb449f948e42cb302dd7a686cb29a3423a8367f99ff41780942498"
