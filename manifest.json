@@ -1,10 +1,10 @@
 {
- "versionCode": 52,
- "versionName": "2.1.1-idle-grace",
- "apkUrl": "app-52.apk",
- "apkSha256": "581d0d6c023e4742b2e91b8d2b3bce4f8a43a48b0e238ff989b6e185adcb3e5a",
- "notes": "fix: no flicker to the clock on a brief empty player answer",
- "published": "2026-11-28T19:53:52Z",
+ "versionCode": 53,
+ "versionName": "2.2.0-play-podcasts",
+ "apkUrl": "app-53.apk",
+ "apkSha256": "236d49f56df6043196a77a8de142bf05166322be18dc40d05eeae5cdd0881d0a",
+ "notes": "v53: Podcasts page, Spotify play page and voice search, design fixes",
+ "published": "2026-11-29T19:44:23Z",
  "voice": {
   "modelUrl": "https://github.com/chrispayneseo/spotify-lonovo/releases/download/model/vosk-model-small-en-us-0.15.zip",
   "modelSha256": "30f26242c4eb449f948e42cb302dd7a686cb29a3423a8367f99ff41780942498"
