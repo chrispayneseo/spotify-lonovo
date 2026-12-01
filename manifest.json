@@ -1,10 +1,10 @@
 {
- "versionCode": 58,
- "versionName": "2.5.0-home",
- "apkUrl": "app-58.apk",
- "apkSha256": "217035cfcbf85af55692c0421852ba3eed6e2be415061c97b3652d62c764747a",
- "notes": "Media and Status pages, alert dot",
- "published": "2026-12-01T16:55:18Z",
+ "versionCode": 59,
+ "versionName": "2.5.1-screencare",
+ "apkUrl": "app-59.apk",
+ "apkSha256": "a8904d7b25d694e3fc2264eb62364a3da8dd701f498f7449f64e50d7d438bc16",
+ "notes": "Screen care: deck rest limit, burn-in guard, 4am wipe, brightness cap",
+ "published": "2026-12-01T19:43:13Z",
  "voice": {
   "modelUrl": "https://github.com/chrispayneseo/spotify-lonovo/releases/download/model/vosk-model-small-en-us-0.15.zip",
   "modelSha256": "30f26242c4eb449f948e42cb302dd7a686cb29a3423a8367f99ff41780942498"
