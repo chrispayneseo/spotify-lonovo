@@ -1,10 +1,10 @@
 {
- "versionCode": 57,
- "versionName": "2.4.0-departures",
- "apkUrl": "app-57.apk",
- "apkSha256": "320a6c709ed4478116d87a47de9f4d9215f8f664d35e0b79277050e4866256cd",
- "notes": "departures page, full-screen flights map, deck only when docked",
- "published": "2026-11-30T15:42:51Z",
+ "versionCode": 58,
+ "versionName": "2.5.0-home",
+ "apkUrl": "app-58.apk",
+ "apkSha256": "217035cfcbf85af55692c0421852ba3eed6e2be415061c97b3652d62c764747a",
+ "notes": "Media and Status pages, alert dot",
+ "published": "2026-12-01T16:55:18Z",
  "voice": {
   "modelUrl": "https://github.com/chrispayneseo/spotify-lonovo/releases/download/model/vosk-model-small-en-us-0.15.zip",
   "modelSha256": "30f26242c4eb449f948e42cb302dd7a686cb29a3423a8367f99ff41780942498"
